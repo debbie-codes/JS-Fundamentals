@@ -1,6 +1,6 @@
-const firstLine = 'C is Fun';
-const secondLine = 'Python is Cool'
-const thirdLine = 'Javascript is amazing'
+const firstLine = 'C is fun';
+const secondLine = 'Python is cool';
+const thirdLine = 'JavaScript is amazing';
 
 console.log(firstLine);
 console.log(secondLine);
